@@ -1,0 +1,10 @@
+/* This is the file the build actually loads (see /index.css). It pulls in
+ * the project's real design system — fonts and the branded light/dark
+ * color theme — so they override the generic shadcn fallback colors
+ * that ship in /default_shadcn_theme.css. Without these two imports the
+ * app was silently rendering with the fallback theme, whose dark mode
+ * sets --card equal to --background (no surface separation) and skips
+ * the project's fonts entirely — the actual root cause of the flat,
+ * hard-to-read dark UI. */
+@import './fonts.css';
+@import './theme.css';
